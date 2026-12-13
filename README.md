@@ -1,6 +1,6 @@
 # hi, i'm ewan
 
-*Tha mi Pàgannach agus tha mi a' togail innealan airson AT Protocol.*
+*Tha mi Pàgannach agus tha mi a' togail innealan airson am Pròtacal AT.*
 
 Anglo-Scottish pagan, poet, and programmer from the UK. I build AT Protocol tools, small games, and self-hosted services.
 
